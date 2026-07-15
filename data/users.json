@@ -1,0 +1,20 @@
+[
+  {
+    "id": "user_admin",
+    "username": "admin",
+    "password": "admin123",
+    "name": "管理者 太郎",
+    "role": "admin",
+    "active": true,
+    "createdAt": "2025-01-05T09:00:00.000Z"
+  },
+  {
+    "id": "user_staff",
+    "username": "staff",
+    "password": "staff123",
+    "name": "担当 花子",
+    "role": "user",
+    "active": true,
+    "createdAt": "2025-02-10T09:00:00.000Z"
+  }
+]

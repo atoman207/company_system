@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="sans-serif">
+  <rect width="640" height="400" rx="16" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+  <rect x="24" y="24" width="592" height="52" rx="8" fill="#1e3a8a"/>
+  <text x="40" y="58" fill="#ffffff" font-size="24" font-weight="bold">パスポート / PASSPORT</text>
+  <rect x="40" y="110" width="140" height="170" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+  <text x="110" y="200" fill="#94a3b8" font-size="14" text-anchor="middle">顔写真</text>
+  <text x="210" y="130" fill="#334155" font-size="16">氏名: SAMPLE NAME</text>
+  <text x="210" y="165" fill="#334155" font-size="16">国籍: SAMPLE</text>
+  <text x="210" y="200" fill="#334155" font-size="16">旅券番号: N1234567</text>
+  <text x="210" y="235" fill="#dc2626" font-size="16" font-weight="bold">有効期限: 2031/05/09</text>
+  <text x="40" y="330" fill="#64748b" font-size="14">※ これはデモ用プレースホルダー画像です。</text>
+  <text x="40" y="356" fill="#64748b" font-size="14">実際のスキャン画像を public/images/documents/ に配置してください。</text>
+</svg>

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "doc_0001",
+    "employeeId": "emp_0002",
+    "type": "residence_card",
+    "number": "AB12345678CD",
+    "issueDate": "2023-02-01",
+    "expiryDate": "2026-01-31",
+    "fileUrl": "/images/documents/residence_card_sample.svg",
+    "notes": "在留資格：技能実習2号",
+    "createdAt": "2024-02-15T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0002",
+    "employeeId": "emp_0002",
+    "type": "passport",
+    "number": "N1234567",
+    "issueDate": "2021-05-10",
+    "expiryDate": "2031-05-09",
+    "fileUrl": "/images/documents/passport_sample.svg",
+    "notes": "",
+    "createdAt": "2024-02-15T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0003",
+    "employeeId": "emp_0004",
+    "type": "residence_card",
+    "number": "EF98765432GH",
+    "issueDate": "2023-08-15",
+    "expiryDate": "2025-08-14",
+    "fileUrl": "/images/documents/residence_card_sample.svg",
+    "notes": "在留資格：技術・人文知識・国際業務（更新間近・要確認）",
+    "createdAt": "2025-06-20T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0004",
+    "employeeId": "emp_0001",
+    "type": "drivers_license",
+    "number": "301234567890",
+    "issueDate": "2021-04-12",
+    "expiryDate": "2027-05-12",
+    "fileUrl": "/images/documents/drivers_license_sample.svg",
+    "notes": "普通自動車第一種",
+    "createdAt": "2023-06-01T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0005",
+    "employeeId": "emp_0006",
+    "type": "residence_card",
+    "number": "IJ11223344KL",
+    "issueDate": "2024-07-01",
+    "expiryDate": "2025-09-30",
+    "fileUrl": "/images/documents/residence_card_sample.svg",
+    "notes": "在留資格：定住者（有効期限まで残りわずか）",
+    "createdAt": "2024-08-01T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0006",
+    "employeeId": "emp_0010",
+    "type": "residence_card",
+    "number": "MN55667788OP",
+    "issueDate": "2023-10-01",
+    "expiryDate": "2026-09-30",
+    "fileUrl": "/images/documents/residence_card_sample.svg",
+    "notes": "在留資格：技能実習1号",
+    "createdAt": "2023-11-01T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0007",
+    "employeeId": "emp_0012",
+    "type": "residence_card",
+    "number": "QR99001122ST",
+    "issueDate": "2024-03-15",
+    "expiryDate": "2027-03-14",
+    "fileUrl": "/images/documents/residence_card_sample.svg",
+    "notes": "在留資格：技術・人文知識・国際業務",
+    "createdAt": "2024-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0008",
+    "employeeId": "emp_0008",
+    "type": "drivers_license",
+    "number": "802233445566",
+    "issueDate": "2022-03-14",
+    "expiryDate": "2026-04-14",
+    "fileUrl": "/images/documents/drivers_license_sample.svg",
+    "notes": "普通自動車第一種",
+    "createdAt": "2020-07-01T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0009",
+    "employeeId": "emp_0003",
+    "type": "contract",
+    "number": "CT-2022-0031",
+    "issueDate": "2022-10-01",
+    "expiryDate": null,
+    "fileUrl": "/images/documents/contract_sample.svg",
+    "notes": "無期雇用契約",
+    "createdAt": "2022-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "doc_0010",
+    "employeeId": "emp_0008",
+    "type": "my_number",
+    "number": "1234-5678-9012",
+    "issueDate": "2019-06-01",
+    "expiryDate": "2029-03-14",
+    "fileUrl": "/images/documents/mynumber_sample.svg",
+    "notes": "",
+    "createdAt": "2020-07-01T00:00:00.000Z"
+  }
+]
